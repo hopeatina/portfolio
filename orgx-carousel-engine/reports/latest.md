@@ -1,6 +1,6 @@
-# OrgX carousel learning report — 2026-12-14
+# OrgX carousel learning report — 2026-12-21
 
-_generated 2026-12-14T15:31:24.378Z • lookback 30d • metric: engagement_rate_
+_generated 2026-12-21T15:25:53.884Z • lookback 30d • metric: engagement_rate_
 
 ## Status: warming up (0 post(s) with metrics)
 
@@ -9,6 +9,6 @@ The loop is wired and waiting on data. To start learning:
 2. Approve the queued **Ideas** in Buffer so they actually publish.
 3. Metrics lag ~24h; the learner will fold them in on its next run.
 
-**Experiments logged:** 146 • **rendered/queued but no metrics yet:** 146
+**Experiments logged:** 153 • **rendered/queued but no metrics yet:** 153
 **Seed concepts still unused:** 0/15
 
